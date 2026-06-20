@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML PPT Creator"
+  short_description: "根据要求生成精美、可交互、可离线打开的 HTML 幻灯片演示"
+  default_prompt: "Use $html-ppt-creator to create a polished HTML slide presentation from my requirements."
